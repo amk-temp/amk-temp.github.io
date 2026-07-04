@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Anagha Mysore Kumara</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Site header: fixed glassmorphism nav overlays the hero and remains visible while scrolling -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero banner: name, social links, and profile photo -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero__banner">
+      <img
+        src="assets/images/banner.png"
+        alt=""
+        class="hero__image"
+        width="1920"
+        height="1080"
+      >
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__layout">
+        <div class="hero__content">
+          <h1 class="hero__name">Anagha Mysore Kumara</h1>
+          <div class="hero__social">
+            <a
+              href="https://www.linkedin.com/in/anagha-mysore-kumara-616a43107/"
+              class="social-btn"
+              aria-label="Visit LinkedIn profile"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a
+              href="https://x.com/AnaghaKumara"
+              class="social-btn"
+              aria-label="Visit X profile"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+            <a
+              href="mailto:anaghakumara@gmail.com"
+              class="social-btn"
+              aria-label="Send email to Anagha Mysore Kumara"
+            >
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero__photo-wrap">
+          <img
+            src="assets/images/anagha-background-removed.jpeg"
+            alt="Portrait of Anagha Mysore Kumara"
+            class="hero__photo"
+            width="800"
+            height="1200"
+          >
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Intro section: role and statement appear below the banner -->
+    <section class="intro" aria-labelledby="intro-heading">
+      <div class="intro__inner">
+        <h2 id="intro-heading" class="intro__name">Anagha Mysore Kumara</h2>
+        <p class="intro__role">Consultant at Sattva Consulting, Bangalore</p>
+        <p class="intro__statement">
+          Helping organizations solve complex social and business challenges through structured thinking, research-driven insights, and collaborative execution.
+        </p>
+      </div>
+    </section>
+
+    <!-- About Me section -->
+    <section class="about" aria-labelledby="about-heading">
+      <div class="about__inner">
+        <div class="about__content">
+          <h2 id="about-heading" class="about__heading">About Me</h2>
+          <div class="about__text">
+            <p>
+              Over the past four years, I have worked across education, development, and social impact - designing and leading programmes that have reached thousands of students. My experience spans programme evaluation, monitoring and evaluation, and impact measurement, and I am a firm believer that meaningful change begins with evidence-based decisions.
+            </p>
+            <p>
+              I am at my best when strategy meets execution. My engineering background shapes how I approach problems - with systems thinking, structure, and clarity - and I am passionate about building scalable solutions that create social impact you can actually measure.
+            </p>
+          </div>
+        </div>
+
+        <div class="about__highlights">
+          <ul class="about__cards">
+            <li class="about-card">
+              <div class="about-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-route"></i>
+              </div>
+              <h3 class="about-card__title">Strategy to Execution</h3>
+              <p class="about-card__desc">Bridging high-level ideas with practical implementation.</p>
+            </li>
+            <li class="about-card">
+              <div class="about-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h3 class="about-card__title">Impact Evaluation</h3>
+              <p class="about-card__desc">Designing frameworks to measure outcomes that matter.</p>
+            </li>
+            <li class="about-card">
+              <div class="about-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-diagram-project"></i>
+              </div>
+              <h3 class="about-card__title">Systems Thinking</h3>
+              <p class="about-card__desc">Applying structured problem-solving to complex social challenges.</p>
+            </li>
+            <li class="about-card">
+              <div class="about-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+              <h3 class="about-card__title">Collaboration</h3>
+              <p class="about-card__desc">Leading cross-functional teams to deliver meaningful change.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience section -->
+    <section class="experience" aria-labelledby="experience-heading">
+      <div class="experience__inner">
+        <header class="experience__header">
+          <h2 id="experience-heading" class="experience__heading">Experience</h2>
+          <p class="experience__subtitle">
+            Building measurable impact across consulting, social development, education, and technology.
+          </p>
+        </header>
+
+        <ol class="exp-accordion">
+          <li class="exp-item">
+            <h3 class="exp-item__title">
+              <button
+                type="button"
+                class="exp-item__trigger"
+                id="exp-trigger-1"
+                aria-expanded="false"
+                aria-controls="exp-panel-1"
+              >
+                <span class="exp-item__header">
+                  <span class="exp-item__role">Consultant</span>
+                  <span class="exp-item__company">Sattva Consulting</span>
+                  <span class="exp-item__meta">
+                    <span class="exp-item__dates"><time datetime="2026-06">Jun 2026</time> – Present</span>
+                    <span class="exp-item__location">Bangalore</span>
+                  </span>
+                </span>
+                <span class="exp-item__chevron" aria-hidden="true">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+            </h3>
+            <div id="exp-panel-1" class="exp-item__panel" role="region" aria-labelledby="exp-trigger-1" aria-hidden="true">
+              <div class="exp-item__panel-inner">
+                <ul class="exp-item__details">
+                  <li>Supporting consulting engagements across the social impact and development sector.</li>
+                  <li>Working on research, programme strategy, evidence generation, and implementation support.</li>
+                  <li>Applying structured problem solving and data-driven approaches to improve programme effectiveness.</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="exp-item">
+            <h3 class="exp-item__title">
+              <button
+                type="button"
+                class="exp-item__trigger"
+                id="exp-trigger-2"
+                aria-expanded="false"
+                aria-controls="exp-panel-2"
+              >
+                <span class="exp-item__header">
+                  <span class="exp-item__role">Associate Senior – Vertical Manager</span>
+                  <span class="exp-item__company">U&amp;I Trust</span>
+                  <span class="exp-item__meta">
+                    <span class="exp-item__dates"><time datetime="2024-04">Apr 2024</time> – <time datetime="2026-06">Jun 2026</time></span>
+                  </span>
+                </span>
+                <span class="exp-item__chevron" aria-hidden="true">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+            </h3>
+            <div id="exp-panel-2" class="exp-item__panel" role="region" aria-labelledby="exp-trigger-2" aria-hidden="true">
+              <div class="exp-item__panel-inner">
+                <ul class="exp-item__details">
+                  <li>Led intervention design and strategy for U&amp;I Trust's child development vertical serving over 4,000 students across 40+ cities.</li>
+                  <li>Designed the Teach Programme Framework including an Integrated Life Skills Intervention.</li>
+                  <li>Built an OECD-DAC aligned programme evaluation framework using quasi-experimental methods demonstrating a 0.36 SD improvement in foundational literacy and numeracy.</li>
+                  <li>Created the Holistic Impact Index based on the Human Development Index methodology to measure academic, life skills, and career outcomes.</li>
+                  <li>Led hiring, mentoring, team performance, pilot programmes, and cross-functional collaboration across Learning &amp; Development, Monitoring &amp; Evaluation, and Community teams.</li>
+                </ul>
+                <ul class="exp-item__metrics" aria-label="Key metrics">
+                  <li class="exp-metric">4000+ Students</li>
+                  <li class="exp-metric">40+ Cities</li>
+                  <li class="exp-metric">0.36 SD Improvement</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="exp-item">
+            <h3 class="exp-item__title">
+              <button
+                type="button"
+                class="exp-item__trigger"
+                id="exp-trigger-3"
+                aria-expanded="false"
+                aria-controls="exp-panel-3"
+              >
+                <span class="exp-item__header">
+                  <span class="exp-item__role">Teach Manager</span>
+                  <span class="exp-item__company">U&amp;I Trust</span>
+                  <span class="exp-item__meta">
+                    <span class="exp-item__dates"><time datetime="2022-01">Jan 2022</time> – <time datetime="2024-03">Mar 2024</time></span>
+                    <span class="exp-item__location">Bengaluru</span>
+                  </span>
+                </span>
+                <span class="exp-item__chevron" aria-hidden="true">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+            </h3>
+            <div id="exp-panel-3" class="exp-item__panel" role="region" aria-labelledby="exp-trigger-3" aria-hidden="true">
+              <div class="exp-item__panel-inner">
+                <ul class="exp-item__details">
+                  <li>Managed programme implementation across Mysore and Mangalore supporting more than 200 students.</li>
+                  <li>Delivered over 20,000 learning hours through a volunteer-driven education model.</li>
+                  <li>Co-designed the organisation's impact measurement model.</li>
+                  <li>Built a Learning Lag Calculator reducing learning gaps by 38%.</li>
+                  <li>Led recruitment of over 450 volunteers and stakeholders.</li>
+                  <li>Raised ₹11 lakh through city-wide fundraising campaigns.</li>
+                  <li>Designed and delivered six Learning &amp; Development training cycles.</li>
+                </ul>
+                <ul class="exp-item__metrics" aria-label="Key metrics">
+                  <li class="exp-metric">200+ Students</li>
+                  <li class="exp-metric">20,000+ Learning Hours</li>
+                  <li class="exp-metric">38% Learning Gap Reduction</li>
+                  <li class="exp-metric">450+ Volunteers</li>
+                  <li class="exp-metric">₹11L Raised</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="exp-item">
+            <h3 class="exp-item__title">
+              <button
+                type="button"
+                class="exp-item__trigger"
+                id="exp-trigger-4"
+                aria-expanded="false"
+                aria-controls="exp-panel-4"
+              >
+                <span class="exp-item__header">
+                  <span class="exp-item__role">Software Engineer</span>
+                  <span class="exp-item__company">Mindtree</span>
+                  <span class="exp-item__meta">
+                    <span class="exp-item__dates"><time datetime="2021-10">Oct 2021</time> – <time datetime="2022-01">Jan 2022</time></span>
+                  </span>
+                </span>
+                <span class="exp-item__chevron" aria-hidden="true">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+            </h3>
+            <div id="exp-panel-4" class="exp-item__panel" role="region" aria-labelledby="exp-trigger-4" aria-hidden="true">
+              <div class="exp-item__panel-inner">
+                <ul class="exp-item__details">
+                  <li>Worked with Adobe Experience Manager (AEM) and Java to build enterprise software solutions.</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="exp-item">
+            <h3 class="exp-item__title">
+              <button
+                type="button"
+                class="exp-item__trigger"
+                id="exp-trigger-5"
+                aria-expanded="false"
+                aria-controls="exp-panel-5"
+              >
+                <span class="exp-item__header">
+                  <span class="exp-item__role">Research Intern</span>
+                  <span class="exp-item__company">Antriksh Labs Pvt Ltd</span>
+                  <span class="exp-item__meta">
+                    <span class="exp-item__dates"><time datetime="2020-05">May 2020</time> – <time datetime="2021-01">Jan 2021</time></span>
+                  </span>
+                </span>
+                <span class="exp-item__chevron" aria-hidden="true">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+            </h3>
+            <div id="exp-panel-5" class="exp-item__panel" role="region" aria-labelledby="exp-trigger-5" aria-hidden="true">
+              <div class="exp-item__panel-inner">
+                <ul class="exp-item__details">
+                  <li>Worked on hardware acceleration projects using High-Level Synthesis (HLS) and OpenCL.</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="exp-item">
+            <h3 class="exp-item__title">
+              <button
+                type="button"
+                class="exp-item__trigger"
+                id="exp-trigger-6"
+                aria-expanded="false"
+                aria-controls="exp-panel-6"
+              >
+                <span class="exp-item__header">
+                  <span class="exp-item__role">Summer Intern</span>
+                  <span class="exp-item__company">National Instruments</span>
+                  <span class="exp-item__meta">
+                    <span class="exp-item__dates"><time datetime="2020-04">Apr 2020</time> – <time datetime="2020-06">Jun 2020</time></span>
+                  </span>
+                </span>
+                <span class="exp-item__chevron" aria-hidden="true">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+            </h3>
+            <div id="exp-panel-6" class="exp-item__panel" role="region" aria-labelledby="exp-trigger-6" aria-hidden="true">
+              <div class="exp-item__panel-inner">
+                <ul class="exp-item__details">
+                  <li>Supported engineering projects as part of a summer internship.</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section class="skills" aria-labelledby="skills-heading">
+      <div class="skills__inner">
+        <header class="skills__header">
+          <h2 id="skills-heading" class="skills__heading">Skills</h2>
+          <p class="skills__subtitle">
+            A blend of strategy, programme leadership, research, and technical expertise.
+          </p>
+        </header>
+
+        <ul class="skills__grid">
+          <li class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-lightbulb"></i>
+            </div>
+            <h3 class="skill-card__title">Strategy &amp; Programme Design</h3>
+            <p class="skill-card__desc">Designing interventions that connect strategy with measurable outcomes.</p>
+            <ul class="skill-card__chips">
+              <li class="skill-chip">Program Design</li>
+              <li class="skill-chip">Program Management</li>
+              <li class="skill-chip">Policy Analysis</li>
+              <li class="skill-chip">Logical Framework Analysis</li>
+              <li class="skill-chip">Risk Assessment</li>
+              <li class="skill-chip">Creative Problem Solving</li>
+            </ul>
+          </li>
+
+          <li class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3 class="skill-card__title">Monitoring, Evaluation &amp; Learning</h3>
+            <p class="skill-card__desc">Building evidence-driven systems to measure impact and guide decisions.</p>
+            <ul class="skill-card__chips">
+              <li class="skill-chip">Program Evaluation</li>
+              <li class="skill-chip">Evaluation &amp; Learning</li>
+              <li class="skill-chip">Data Governance</li>
+              <li class="skill-chip">Reporting &amp; Analysis</li>
+              <li class="skill-chip">Progress Monitoring</li>
+              <li class="skill-chip">Qualitative &amp; Quantitative Research</li>
+              <li class="skill-chip">Social Impact</li>
+            </ul>
+          </li>
+
+          <li class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h3 class="skill-card__title">Leadership &amp; Collaboration</h3>
+            <p class="skill-card__desc">Leading teams and working across functions to deliver meaningful change.</p>
+            <ul class="skill-card__chips">
+              <li class="skill-chip">Team Leadership</li>
+              <li class="skill-chip">Stakeholder Engagement</li>
+              <li class="skill-chip">Cross-functional Coordination</li>
+              <li class="skill-chip">Capacity Building</li>
+              <li class="skill-chip">Performance Management</li>
+              <li class="skill-chip">Communication</li>
+              <li class="skill-chip">Public Speaking</li>
+            </ul>
+          </li>
+
+          <li class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="skill-card__title">Education &amp; Learning Design</h3>
+            <p class="skill-card__desc">Creating learning experiences that support growth and long-term impact.</p>
+            <ul class="skill-card__chips">
+              <li class="skill-chip">Curriculum Design</li>
+              <li class="skill-chip">Curriculum Development</li>
+              <li class="skill-chip">Fundraising</li>
+              <li class="skill-chip">Management</li>
+            </ul>
+          </li>
+
+          <li class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <h3 class="skill-card__title">Project &amp; Operations</h3>
+            <p class="skill-card__desc">Managing programmes through structured execution and continuous improvement.</p>
+            <ul class="skill-card__chips">
+              <li class="skill-chip">Administration</li>
+              <li class="skill-chip">Quality Control</li>
+              <li class="skill-chip">Troubleshooting</li>
+              <li class="skill-chip">Strategic Sourcing</li>
+              <li class="skill-chip">Project Management</li>
+            </ul>
+          </li>
+
+          <li class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3 class="skill-card__title">Technical Foundation</h3>
+            <p class="skill-card__desc">An engineering background that complements analytical problem solving.</p>
+            <ul class="skill-card__chips">
+              <li class="skill-chip">Python</li>
+              <li class="skill-chip">Java</li>
+              <li class="skill-chip">Adobe Experience Manager (AEM)</li>
+              <li class="skill-chip">Agile Methodologies</li>
+              <li class="skill-chip">OpenCL</li>
+              <li class="skill-chip">HLS</li>
+              <li class="skill-chip">Embedded C</li>
+              <li class="skill-chip">C++</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Volunteering section -->
+    <section class="volunteering" aria-labelledby="volunteering-heading">
+      <div class="volunteering__inner">
+        <header class="volunteering__header">
+          <h2 id="volunteering-heading" class="volunteering__heading">Volunteering</h2>
+          <p class="volunteering__subtitle">
+            Community-led work across education, social service, and student leadership.
+          </p>
+        </header>
+
+        <ul class="volunteering__grid">
+          <li class="vol-card">
+            <div class="vol-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <h3 class="vol-card__role">Chapter Fellow and Mentor</h3>
+            <p class="vol-card__org">U&amp;I Trust</p>
+            <p class="vol-card__meta">
+              <time datetime="2020-03">Mar 2020</time> – <time datetime="2022-02">Feb 2022</time>
+            </p>
+            <span class="vol-card__cause">Education</span>
+            <p class="vol-card__desc">
+              Managed three centres supporting underserved children in Mysore. Recruited and interviewed 250+ applicants for volunteer teaching roles, helped build a community of 130+ volunteers, and trained emerging leaders to contribute more effectively.
+            </p>
+            <ul class="vol-card__badges" aria-label="Impact highlights">
+              <li class="vol-badge">3 Centres</li>
+              <li class="vol-badge">250+ Applicants</li>
+              <li class="vol-badge">130+ Volunteers</li>
+            </ul>
+          </li>
+
+          <li class="vol-card">
+            <div class="vol-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <h3 class="vol-card__role">Teacher</h3>
+            <p class="vol-card__org">U&amp;I Trust</p>
+            <p class="vol-card__meta">
+              <time datetime="2018-07">Jul 2018</time> – <time datetime="2022-01">Jan 2022</time>
+            </p>
+            <span class="vol-card__cause">Education</span>
+            <p class="vol-card__desc">
+              Volunteered as a teacher and leader, supporting educational access for underserved children and contributing to U&amp;I Trust's annual fundraiser.
+            </p>
+            <ul class="vol-card__badges" aria-label="Impact highlights">
+              <li class="vol-badge">₹20K Raised</li>
+            </ul>
+          </li>
+
+          <li class="vol-card">
+            <div class="vol-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h3 class="vol-card__role">Lead</h3>
+            <p class="vol-card__org">U&amp;I Trust</p>
+            <p class="vol-card__meta">
+              <time datetime="2019-04">Apr 2019</time> – <time datetime="2020-04">Apr 2020</time>
+            </p>
+            <span class="vol-card__cause">Education</span>
+            <p class="vol-card__desc">
+              Led a centre for underprivileged children, supported volunteer recruitment, interviewed 100+ teaching applicants, and helped build and lead a volunteer community.
+            </p>
+            <ul class="vol-card__badges" aria-label="Impact highlights">
+              <li class="vol-badge">100+ Applicants</li>
+              <li class="vol-badge">130+ Volunteers</li>
+            </ul>
+          </li>
+
+          <li class="vol-card">
+            <div class="vol-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3 class="vol-card__role">Secretary – Membership Development</h3>
+            <p class="vol-card__org">NIE IEEE Student Branch</p>
+            <p class="vol-card__meta">
+              <time datetime="2019-06">Jun 2019</time> – <time datetime="2020-08">Aug 2020</time>
+            </p>
+            <span class="vol-card__cause">Science and Technology</span>
+            <p class="vol-card__desc">
+              Supported student leadership, membership development, and community-building initiatives within the IEEE student branch.
+            </p>
+          </li>
+
+          <li class="vol-card">
+            <div class="vol-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+            <h3 class="vol-card__role">Volunteer</h3>
+            <p class="vol-card__org">National Service Scheme</p>
+            <p class="vol-card__meta">
+              <time datetime="2017-11">Nov 2017</time> – <time datetime="2021-08">Aug 2021</time>
+            </p>
+            <span class="vol-card__cause">Social Services</span>
+            <p class="vol-card__desc">
+              Contributed to social service initiatives including composting equipment donations to government colleges, blood donation drives, student induction activities, and events for Environment Day and Women's Day.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">Anagha Mysore Kumara</p>
+        <p class="site-footer__tagline">
+          Consultant focused on evidence-based impact, programme design, and social change.
+        </p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Footer">
+        <ul class="site-footer__links">
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="resume.html">Resume</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__social">
+        <a href="#" class="social-btn" aria-label="Visit LinkedIn profile">
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="#" class="social-btn" aria-label="Visit X profile">
+          <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+        </a>
+        <a
+          href="mailto:anaghakumara@gmail.com"
+          class="social-btn"
+          aria-label="Send email to Anagha Mysore Kumara"
+        >
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <p class="site-footer__copyright">
+        &copy; 2026 Anagha Mysore Kumara. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
